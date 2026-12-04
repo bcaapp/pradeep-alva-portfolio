@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Dr Pradeep Alva's research in urban digital twins, building decarbonisation, and interactive data applications."
+    />
+    <meta name="theme-color" content="#f5f4ee" />
+    <title>Dr Pradeep Alva — Urban Digital Twins &amp; Building Decarbonisation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="identity" href="#top" aria-label="Dr Pradeep Alva, home">
+        <span class="identity-mark" aria-hidden="true">PA<span>.</span></span>
+        <span class="identity-copy">
+          <strong>Dr Pradeep Alva</strong>
+          <small>Research · Digital twins · Cities</small>
+        </span>
+      </a>
+      <div class="header-actions">
+        <a class="header-link" href="https://orcid.org/0000-0001-7997-1894" target="_blank" rel="noreferrer">ORCID <span aria-hidden="true">↗</span></a>
+        <a class="header-link contact-link" href="mailto:p.alva@ucl.ac.uk">Contact <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero page-width" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Research Fellow · University College London</p>
+          <h1 id="hero-title">Making city data<br />work for <span>better futures.</span></h1>
+          <p class="hero-intro">
+            I work at the intersection of urban digital twins, building decarbonisation, and spatial data —
+            turning complex research into tools people can explore and use.
+          </p>
+          <div class="hero-actions">
+            <button class="button button-dark" type="button" data-open-tab="research">Explore my research <span aria-hidden="true">↘</span></button>
+            <button class="button button-light" type="button" data-open-tab="ghg-app">Open the GHG app <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="hero-meta">
+            <span>Based at The Bartlett, UCL</span>
+            <span class="meta-separator" aria-hidden="true">/</span>
+            <span>London, UK</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract illustration of connected buildings and city data">
+          <div class="art-label art-label-top">URBAN SYSTEMS <span>01 — 04</span></div>
+          <svg class="city-graphic" viewBox="0 0 540 440" role="img" aria-labelledby="city-title city-desc">
+            <title id="city-title">Connected city blocks</title>
+            <desc id="city-desc">A minimal line illustration of buildings connected by data pathways.</desc>
+            <defs>
+              <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+                <path d="M22 0H0V22" fill="none" stroke="currentColor" stroke-opacity=".09" stroke-width="1" />
+              </pattern>
+            </defs>
+            <rect x="15" y="12" width="510" height="410" rx="8" fill="url(#grid)" />
+            <path class="city-path" d="M70 340H468M90 340V174h75v166m0-102h61v102m0 0V120h88v220m0-153h65v153m0 0V88h63v252" />
+            <path class="city-path city-path-fine" d="M102 203h48m-48 24h48m-48 24h48m-48 24h48m-48 24h48m27-38h41m-41 24h41m-41 24h41m18-145h65m-65 25h65m-65 25h65m-65 25h65m-65 25h65m-65 25h65m0-128v128m22-128v128m23-128v128m24-128v128m-24-173h40m-40 24h40m-40 24h40m-40 24h40m-40 24h40m-40 24h40m-40 24h40m20-207h31m-31 24h31m-31 24h31m-31 24h31m-31 24h31m-31 24h31m-31 24h31" />
+            <path class="data-path" d="M57 110h86l38 38h74l45-47h105l44 46" />
+            <circle class="data-node" cx="57" cy="110" r="6" />
+            <circle class="data-node" cx="143" cy="110" r="5" />
+            <circle class="data-node" cx="181" cy="148" r="5" />
+            <circle class="data-node" cx="255" cy="148" r="5" />
+            <circle class="data-node" cx="300" cy="101" r="5" />
+            <circle class="data-node" cx="405" cy="101" r="5" />
+            <circle class="data-node" cx="449" cy="147" r="6" />
+            <path class="map-line" d="M63 371c44-13 59 12 96-3s57-14 91 0 58 16 92 0 57-16 106 1" />
+            <text class="art-caption" x="30" y="400">MODEL · MEASURE · DECIDE</text>
+          </svg>
+          <div class="art-label art-label-bottom"><span>DATA → INSIGHT</span><span>51°31′N 00°07′W</span></div>
+          <span class="art-orbit orbit-one" aria-hidden="true"></span>
+          <span class="art-orbit orbit-two" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="quick-facts page-width" aria-label="Profile highlights">
+        <div class="fact"><strong>Research focus</strong><span>Urban digital twins &amp; decarbonisation</span></div>
+        <div class="fact"><strong>Current roles</strong><span>Research Fellow + Teaching Assistant · UCL</span></div>
+        <div class="fact"><strong>Research outputs</strong><span><b id="publication-total">16</b> publications &amp; works</span></div>
+        <a class="fact fact-link" href="mailto:p.alva@ucl.ac.uk"><strong>Get in touch</strong><span>p.alva@ucl.ac.uk <b aria-hidden="true">↗</b></span></a>
+      </section>
+
+      <section class="workspace page-width" aria-label="Portfolio sections">
+        <div class="workspace-heading">
+          <div>
+            <p class="eyebrow">Explore the portfolio</p>
+            <h2>Research made tangible.</h2>
+          </div>
+          <p class="workspace-hint"><span class="hint-dot" aria-hidden="true"></span> Select a section to explore</p>
+        </div>
+
+        <div class="tab-list" role="tablist" aria-label="Portfolio sections">
+          <button class="tab-button is-active" id="tab-profile" type="button" role="tab" aria-selected="true" aria-controls="panel-profile" tabindex="0" data-tab="profile">Overview</button>
+          <button class="tab-button" id="tab-experience" type="button" role="tab" aria-selected="false" aria-controls="panel-experience" tabindex="-1" data-tab="experience">Experience <span>01</span></button>
+          <button class="tab-button" id="tab-research" type="button" role="tab" aria-selected="false" aria-controls="panel-research" tabindex="-1" data-tab="research">Publications <span id="tab-publication-total">16</span></button>
+          <button class="tab-button" id="tab-skills" type="button" role="tab" aria-selected="false" aria-controls="panel-skills" tabindex="-1" data-tab="skills">Skills &amp; education</button>
+          <button class="tab-button" id="tab-ghg-app" type="button" role="tab" aria-selected="false" aria-controls="panel-ghg-app" tabindex="-1" data-tab="ghg-app">GHG app <span class="tab-live" aria-label="Live demo">↗</span></button>
+        </div>
+
+        <section class="tab-panel is-visible" id="panel-profile" role="tabpanel" aria-labelledby="tab-profile" tabindex="0" data-panel="profile">
+          <div class="overview-grid">
+            <div class="overview-main">
+              <p class="section-kicker">01 / About</p>
+              <h3>Research that connects buildings, people, and the city.</h3>
+              <p>
+                I am a Research Fellow in Digital Twin Data Engineering at UCL’s Bartlett School of Sustainable
+                Construction, and a Teaching Assistant in Data Visualisation at UCL School of Management.
+                My work brings together city-scale data, building performance, and interactive digital tools.
+              </p>
+              <p>
+                My PhD at the National University of Singapore explored urban digital twins for building
+                operational greenhouse gas emissions. More recently, I have worked on whole-life carbon and
+                material recycling potential, climate resilience, and interactive decision-support dashboards.
+              </p>
+              <div class="keyword-row" aria-label="Research topics">
+                <span>Urban digital twins</span><span>Building GHG</span><span>Whole-life carbon</span><span>Spatial data</span>
+              </div>
+            </div>
+            <aside class="overview-side">
+              <div class="side-card current-card">
+                <span class="side-index">NOW / 2026—</span>
+                <h4>BLUEPRINT</h4>
+                <p>Research Fellow, The Bartlett School of Sustainable Construction, UCL.</p>
+                <a href="https://blueprintproject.eu/about/the-project/" target="_blank" rel="noreferrer">About the project <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="side-card">
+                <span class="side-index">RECOGNITION</span>
+                <p><strong>Young CAADRIA Award</strong><br />Awarded for research on estimating operational GHG emissions with an urban digital twin.</p>
+                <span class="award-year">2024</span>
+              </div>
+              <a class="side-card side-card-link" href="https://orcid.org/0000-0001-7997-1894" target="_blank" rel="noreferrer">
+                <span class="side-index">RESEARCHER ID</span>
+                <p>Explore my publications and research record.</p>
+                <span class="orcid-link">ORCID <span aria-hidden="true">↗</span></span>
+              </a>
+            </aside>
+          </div>
+          <div class="feature-strip">
+            <div class="feature-number">01<span>—</span>03</div>
+            <div><strong>From research to interaction</strong><p>Explore my work on emissions and intervention planning in the live GHG app.</p></div>
+            <button class="text-button" type="button" data-open-tab="ghg-app">View the app <span aria-hidden="true">→</span></button>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-experience" role="tabpanel" aria-labelledby="tab-experience" tabindex="0" data-panel="experience" hidden>
+          <div class="panel-intro">
+            <p class="section-kicker">02 / Experience</p>
+            <h3>Research and teaching across digital construction and sustainable cities.</h3>
+            <p>Selected academic roles and projects, newest first.</p>
+          </div>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-date">APR 2026 — NOW</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <div class="timeline-title-row"><h4>Research Fellow in Digital Twin Data Engineering</h4><span class="role-tag">Current</span></div>
+                <p class="timeline-org">The Bartlett School of Sustainable Construction · University College London</p>
+                <p>BLUEPRINT project. Researching digital twin data engineering for the built environment.</p>
+                <a class="inline-link" href="https://blueprintproject.eu/about/the-project/" target="_blank" rel="noreferrer">BLUEPRINT project <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">SEP 2026 — NOW</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h4>Teaching Assistant · Data Visualisation</h4>
+                <p class="timeline-org">School of Management · University College London</p>
+                <p>Teaching Assistant for MSIN0167: Data Visualisation, Term 1, 2026/27.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">JUN — DEC 2025</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h4>Postdoctoral Researcher · Circular Future Cities</h4>
+                <p class="timeline-org">Future Cities Laboratory Global · Singapore-ETH Centre</p>
+                <p>Research on building material recycling potential and whole-life carbon assessment for residential buildings at city scale.</p>
+                <a class="inline-link" href="https://fcl.ethz.ch/research/cycles-and-districts/circular-future-cities.html" target="_blank" rel="noreferrer">Circular Future Cities <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">SEP 2025</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h4>Guest Academic · Visiting Postdoctoral Researcher</h4>
+                <p class="timeline-org">Institute of Environmental Engineering · ETH Zurich</p>
+                <p>Invited academic visit with the Department of Civil, Environmental and Geomatic Engineering.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">APR 2021 — APR 2025</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h4>Research Associate · Digital Twin-Enabled System Resilience</h4>
+                <p class="timeline-org">Future Resilient Systems programme · National University of Singapore</p>
+                <p>Developed research on digital twins for urban climate, energy, and infrastructure resilience.</p>
+                <a class="inline-link" href="https://frs.ethz.ch/research/urban-resilience/climate-resilience.html" target="_blank" rel="noreferrer">Climate resilience research <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date">AUG 2017 — MAR 2021</div>
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="timeline-content">
+                <h4>Research Assistant · Spatial computing and urban modelling</h4>
+                <p class="timeline-org">Department of Architecture · National University of Singapore</p>
+                <p>Contributed to spatial computational thinking, virtual reality for spatial learning, and parametric urban modelling projects for Jurong Town Corporation.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="panel-research" role="tabpanel" aria-labelledby="tab-research" tabindex="0" data-panel="research" hidden>
+          <div class="panel-intro research-intro">
+            <div>
+              <p class="section-kicker">03 / Publications</p>
+              <h3>Research, papers, and works in progress.</h3>
+              <p>A selected bibliography from my CV. Use the filters or search by title, topic, or venue.</p>
+            </div>
+            <label class="search-box">
+              <span class="visually-hidden">Search publications</span>
+              <span aria-hidden="true">⌕</span>
+              <input id="publication-search" type="search" placeholder="Search research…" autocomplete="off" />
+              <kbd>/</kbd>
+            </label>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter publications">
+            <button class="filter-button is-selected" type="button" data-filter="all" aria-pressed="true">All works</button>
+            <button class="filter-button" type="button" data-filter="journal" aria-pressed="false">Journal papers</button>
+            <button class="filter-button" type="button" data-filter="conference" aria-pressed="false">Conferences</button>
+            <button class="filter-button" type="button" data-filter="in-progress" aria-pressed="false">In progress</button>
+            <span class="result-count" id="publication-count" aria-live="polite"></span>
+          </div>
+          <div class="publication-list" id="publication-list"></div>
+          <p class="no-results" id="no-results" hidden>No publications match that search. Try another title or topic.</p>
+        </section>
+
+        <section class="tab-panel" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" tabindex="0" data-panel="skills" hidden>
+          <div class="panel-intro">
+            <p class="section-kicker">04 / Skills &amp; education</p>
+            <h3>Methods and foundations for understanding complex places.</h3>
+            <p>Areas of work grounded in my research, teaching, and project experience.</p>
+          </div>
+          <div class="skills-education-grid">
+            <div>
+              <h4 class="column-heading">Research &amp; practice</h4>
+              <div class="skill-list">
+                <article class="skill-card"><span class="skill-symbol">01</span><div><h5>Urban digital twins</h5><p>City-scale data platforms, digital twin architectures, and urban systems use cases.</p></div><span class="skill-mark" aria-hidden="true">↗</span></article>
+                <article class="skill-card"><span class="skill-symbol">02</span><div><h5>Building decarbonisation</h5><p>Operational GHG emissions, energy demand, and evidence for building-system interventions.</p></div><span class="skill-mark" aria-hidden="true">↗</span></article>
+                <article class="skill-card"><span class="skill-symbol">03</span><div><h5>Whole-life carbon &amp; circularity</h5><p>Building material recycling potential and whole-life carbon assessment at city scale.</p></div><span class="skill-mark" aria-hidden="true">↗</span></article>
+                <article class="skill-card"><span class="skill-symbol">04</span><div><h5>Spatial data &amp; visualisation</h5><p>Geospatial tool-chains, parametric urban modelling, and interactive data visualisation.</p></div><span class="skill-mark" aria-hidden="true">↗</span></article>
+                <article class="skill-card"><span class="skill-symbol">05</span><div><h5>Digital tools for decision support</h5><p>Research dashboards for emissions exploration and prioritising low-carbon interventions.</p></div><span class="skill-mark" aria-hidden="true">↗</span></article>
+                <article class="skill-card"><span class="skill-symbol">06</span><div><h5>Spatial computational thinking</h5><p>Procedural, semantic, generative, and performative modelling; course co-design for edX–NUS.</p></div><span class="skill-mark" aria-hidden="true">↗</span></article>
+              </div>
+              <div class="credential-list">
+                <span>Registered Architect · Council of Architecture, India</span>
+                <span>Cesium Certified Developer</span>
+              </div>
+            </div>
+            <div class="education-column">
+              <h4 class="column-heading">Education</h4>
+              <article class="education-card">
+                <span class="education-year">2021 — 2025</span>
+                <h5>Doctor of Philosophy</h5>
+                <p>National University of Singapore</p>
+                <small>Thesis: <em>Urban Digital Twins: Use case of building operational greenhouse gas (GHG) emissions dashboard</em></small>
+              </article>
+              <article class="education-card">
+                <span class="education-year">2016</span>
+                <h5>Master of Integrated Sustainable Design</h5>
+                <p>National University of Singapore</p>
+              </article>
+              <article class="education-card">
+                <span class="education-year">2012</span>
+                <h5>Bachelor of Architecture</h5>
+                <p>BMS College of Architecture · Bengaluru, India</p>
+              </article>
+              <div class="recognition-card">
+                <span class="side-index">SELECTED RECOGNITION</span>
+                <p><strong>2024</strong> · Young CAADRIA Award</p>
+                <p><strong>2024</strong> · World Cities Summit Young Leader</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel app-panel" id="panel-ghg-app" role="tabpanel" aria-labelledby="tab-ghg-app" tabindex="0" data-panel="ghg-app" hidden>
+          <div class="app-heading">
+            <div>
+              <p class="section-kicker">05 / Interactive research</p>
+              <h3>Explore the GHG App.</h3>
+              <p>An urban digital twin dashboard for exploring building emissions and prioritising decarbonisation interventions in Singapore.</p>
+            </div>
+            <a class="button button-dark" href="https://ghgapp.github.io/" target="_blank" rel="noreferrer">Open in a new tab <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="app-highlights">
+            <span><i class="app-dot dot-red"></i> Explore operational GHG emissions and electricity trends</span>
+            <span><i class="app-dot dot-purple"></i> Adjust priorities for potential intervention scenarios</span>
+            <a href="https://ghgapp.github.io/info" target="_blank" rel="noreferrer">How the dashboard works <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="app-frame-wrap">
+            <div class="frame-bar"><span class="frame-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>ghgapp.github.io</span><span class="frame-live"><i></i> LIVE WEBSITE</span></div>
+            <iframe
+              class="app-frame"
+              src="https://ghgapp.github.io/"
+              title="Interactive GHG emissions and intervention-planning application"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="fullscreen"
+            ></iframe>
+          </div>
+          <p class="frame-note">If the demo is blocked by the destination site’s embedding settings, <a href="https://ghgapp.github.io/" target="_blank" rel="noreferrer">open the GHG App directly <span aria-hidden="true">↗</span></a>.</p>
+        </section>
+      </section>
+
+      <section class="closing page-width" aria-label="Contact">
+        <div><p class="eyebrow">Have a question or collaboration in mind?</p><h2>Let’s make useful things<br />with urban data.</h2></div>
+        <a class="button button-dark" href="mailto:p.alva@ucl.ac.uk">Email Pradeep <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="footer-name" href="#top">Pradeep Alva <span>© 2026</span></a>
+      <span>Research · Digital twins · Cities</span>
+      <div><a href="https://orcid.org/0000-0001-7997-1894" target="_blank" rel="noreferrer">ORCID ↗</a><a href="mailto:p.alva@ucl.ac.uk">Email ↗</a></div>
+    </footer>
+  </body>
+</html>
